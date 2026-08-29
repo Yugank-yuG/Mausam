@@ -56,6 +56,33 @@ npm run dev
 No environment variables or API keys are needed — all data sources used are free and keyless.
 
 ## 📁 Project structure
+# 🌤️ Mausam - Weather Web Application
+
+**Mausam** is a sleek and responsive weather forecasting web application that provides real-time weather updates, temperature, humidity, wind speed, and meteorological conditions for any searched location. 
+
+---
+
+## 🚀 Features
+
+- **Real-Time Weather Data:** Fetch live weather updates using modern APIs.
+- **Search Functionality:** Look up weather details for cities worldwide.
+- **Detailed Metrics:** View temperature, feels-like temperature, humidity levels, wind speed, and atmospheric pressure.
+- **Responsive Design:** Optimized for seamless viewing across desktops, tablets, and mobile devices.
+- **Clean UI:** Intuitive and modern user interface.
+
+---
+
+## 📂 Project Structure & File Descriptions
+
+Here is a breakdown of the code files included in the `mausam-github-ready` directory and what each one does:
+
+```text
+mausam-github-ready/
+│
+├── index.html       # Main HTML structure of the application (UI layout, search bar, weather cards)
+├── style.css        # Styling and layout design (responsiveness, color schemes, animations)
+├── script.js        # Core JavaScript logic (API calls, DOM manipulation, event listeners)
+└── assets/          # Directory for images, icons, or logos used in the UI
 
 ```
 mausam/
